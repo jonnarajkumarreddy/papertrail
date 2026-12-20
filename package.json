@@ -1,0 +1,11 @@
+{
+  "name": "papertrail",
+  "version": "1.0.0",
+  "description": "Context War: decides if a student qualifies and cites the smallest set of records that proves it.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
